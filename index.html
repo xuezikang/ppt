@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>拒绝内耗，给心情放个假</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              morandi: {
+                sage: '#9DC1B3', // Sage Green
+                sageLight: '#D6E6DD',
+                cream: '#FDFBF7', // Cream/Beige
+                creamDark: '#F2EBE5',
+                yellow: '#F9E8C9', // Pale Goose Yellow
+                yellowDark: '#EBCFA6',
+                text: '#4A5550', // Dark Grey/Green for text
+                accent: '#E79A8D', // Muted Coral/Pink for alerts
+              }
+            },
+            fontFamily: {
+              sans: ['"Noto Sans SC"', 'Microsoft YaHei', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Noto Sans SC', sans-serif;
+        overflow: hidden; /* Prevent scrolling, act like a slide deck */
+      }
+      /* Smooth fade transition for slides */
+      .slide-enter {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      .slide-enter-active {
+        opacity: 1;
+        transform: translateY(0);
+        transition: opacity 500ms ease-out, transform 500ms ease-out;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
